@@ -1,0 +1,10 @@
+1. **As a Visitor**, I want to be able to view and interact with visualizations of elephant conservation data, so that I can gain insights into elephant population trends, habitat changes, conservation efforts, and threats.
+2. **As a Visitor**, I want to be able to filter elephant sightings by species on a map, so that I can focus on specific types of elephants and their distribution.
+3. **As a Visitor**, I want to be able to click on a polygon or point on the map to view detailed information about elephant sightings, reserves, and conservation factors, so that I can understand the context behind the data.
+4. **As a Researcher**, I want to be able to add new elephant sightings/events to the dashboard, specifying whether the information is public or private, so that I can contribute to the dataset and collaborate with other researchers.
+5. **As a Researcher**, I want to be able to collaborate with other researchers by adding notes and comments to the dashboard, so that we can share insights, discuss findings, and collaborate on conservation efforts.
+6. **As a Researcher**, I want to be able to format notes with different levels of headings, body text, and attach images, so that I can organize and present information effectively.
+7. **As an Administrator**, I want to be able to verify researchers who sign up for access to the dashboard, so that only authorized users can contribute data and collaborate on notes.
+8. **As an Administrator**, I want to be able to verify data added by researchers to ensure its accuracy and reliability, so that the dashboard provides trustworthy information to visitors.
+9. **As a Visitor**, I want to be assured that my personal information and any private data added by researchers are protected and only accessible to authenticated users, in compliance with GDPR regulations.
+10. **As a Visitor**, I want to experience real-time updates to the dashboard whenever new data or notes are added, so that I can stay informed about the latest developments in elephant conservation efforts.
